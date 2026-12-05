@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Open Campus AR展示（音声付き）</title>
+    <title>生活デザイン科情報 AR展示 </title>
     <style>
       body {
         margin: 0;
@@ -52,11 +52,11 @@
           font-weight: bold;
         "
       >
-        👋 ARではじめる（音が出ます）
+        👋 ARではじめる
       </button>
     </model-viewer>
 
-    <audio id="bgm" src="assets/sound.mp3" loop></audio>
+    <!-- <audio id="bgm" src="assets/sound.mp3" loop></audio>-->
 
     <div class="footer">
       <p>ARボタンを押すとキャラクターと共に音が流れます。</p>
@@ -68,6 +68,7 @@
     ></script>
 
     <script>
+      /*
       const modelViewer = document.querySelector("#audio-model");
       const audio = document.querySelector("#bgm");
 
@@ -81,7 +82,7 @@
           audio.currentTime = 0;
         }
       });
-
+      */
       // AR以外のブラウザ上（3D表示）でクリックした時にも音を鳴らしたい場合
       // modelViewer.addEventListener('click', () => {
       //     if (audio.paused) {
